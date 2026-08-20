@@ -1,0 +1,636 @@
+{
+  "0x6b175474e89094c44da98b954eedeac495271d0f": {
+    "symbol": "DAI",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30150,
+        "0x078db7827a5531359f6cb63f62cfa20183c4f10c"
+      ]
+    ]
+  },
+  "0xbaac2b4491727d78d2b78815144570b9f2fe8899": {
+    "symbol": "DOG",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30102,
+        "0xaa88c603d142c371ea0eac8756123c5805edee03"
+      ],
+      [
+        30109,
+        "0xeee3371b89fc43ea970e908536fcddd975135d8a"
+      ]
+    ]
+  },
+  "0xfcf8eda095e37a41e002e266daad7efc1579bc0a": {
+    "symbol": "FLEX",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0x14f37e4d9822baf2e956c65f797b76fa7a914b9f"
+      ],
+      [
+        30102,
+        "0xc9b30623c09f47d5a009d47bc90d19e0fd7ec372"
+      ]
+    ]
+  },
+  "0x0642026e7f0b6ccac5925b4e7fa61384250e1701": {
+    "symbol": "H2O",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0xd1c6f989e9552db523abae2378227fbb059a3976"
+      ],
+      [
+        30106,
+        "0xc6b11a4fd833d1117e9d312c02865647cd961107"
+      ],
+      [
+        30102,
+        "0x03efca7ceb108734d3777684f3c0a0d8ad652f79"
+      ],
+      [
+        30126,
+        "0xa46adf6d5881ca0b8596edadf8f058f8c16d8b68"
+      ],
+      [
+        30167,
+        "0x9c0a820bb01e2807accd1c682d359e92ddd41403"
+      ],
+      [
+        30111,
+        "0xe3c82a836ec85311a433fbd9486efaf4b1afbf48"
+      ],
+      [
+        30109,
+        "0x32ba7cf7d681357529013de6a2cdf93933c0df3f"
+      ]
+    ]
+  },
+  "0x71ab77b7dbb4fa7e017bc15090b2163221420282": {
+    "symbol": "HIGH",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30102,
+        "0x5f4bde007dc06b867f86ebfe4802e34a1ffeed63"
+      ]
+    ]
+  },
+  "0x12f79f8c1a6e47a9b5f0796fdb008bdc182fa19e": {
+    "symbol": "JEWEL",
+    "decimals": 18,
+    "type": "MintBurn",
+    "remotes": [
+      [
+        30106,
+        "0x997ddaa07d716995de90577c123db411584e5e46"
+      ],
+      [
+        30115,
+        "0xccb93dabd71c8dad03fc4ce5559dc3d89f67a260"
+      ],
+      [
+        30116,
+        "0x28b42698caf46b4b012cf38b6c75867e0762186d"
+      ],
+      [
+        30150,
+        "0x30c103f8f5a3a732dfe2dce1cc9446f545527b43"
+      ],
+      [
+        30151,
+        "0x17c09cfc96c865cf546d73365cedb6dc66986963"
+      ]
+    ]
+  },
+  "0x514910771af9ca656af840dff83e8264ecf986ca": {
+    "symbol": "LINK",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30150,
+        "0xfbed1abb3ad0f8c467068de9fde905887e8c9118"
+      ]
+    ]
+  },
+  "0x98585dfc8d9e7d48f0b1ae47ce33332cf4237d96": {
+    "symbol": "NEWO",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0x0877154a755b24d499b8e2bd7ecd54d3c92ba433"
+      ],
+      [
+        30106,
+        "0x4bfc90322dd638f81f034517359bd447f8e0235a"
+      ]
+    ]
+  },
+  "0x6982508145454ce325ddbe47a25d4ec3d2311933": {
+    "symbol": "PEPE",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0xa54b8e178a49f8e5405a4d44bb31f496e5564a05"
+      ],
+      [
+        30102,
+        "0xd2b6f20aa2611e8a7a18e5eec58ca8369f5d356b"
+      ]
+    ]
+  },
+  "0x73968b9a57c6e53d41345fd57a6e6ae27d6cdb2f": {
+    "symbol": "SDT",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0x087d18a77465c34cdfd3a081a2504b7e86ce4ef8"
+      ],
+      [
+        30106,
+        "0xccbf7c451f81752f7d2237f2c18c371e6e089e69"
+      ],
+      [
+        30112,
+        "0xe3c82a836ec85311a433fbd9486efaf4b1afbf48"
+      ],
+      [
+        30116,
+        "0xe3c82a836ec85311a433fbd9486efaf4b1afbf48"
+      ]
+    ]
+  },
+  "0xb753428af26e81097e7fd17f40c88aaa3e04902c": {
+    "symbol": "SFI",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30106,
+        "0xc2bf0a1f7d8da50d608bc96cf701110d4a438312"
+      ]
+    ]
+  },
+  "0xadf7c35560035944e805d98ff17d58cde2449389": {
+    "symbol": "SPEC",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30184,
+        "0x96419929d7949d6a801a6909c145c8eef6a40431"
+      ]
+    ]
+  },
+  "0x0f2d719407fdbeff09d87557abb7232601fd9f29": {
+    "symbol": "SYN",
+    "decimals": 18,
+    "type": "MintBurn",
+    "remotes": [
+      [
+        30110,
+        "0x080f6aed32fc474dd5717105dba5ea57268f46eb"
+      ],
+      [
+        30211,
+        "0xd80d8688b02b3fd3afb81cdb124f188bb5ad0445"
+      ],
+      [
+        30106,
+        "0x1f1e7c893855525b303f99bdf5c3c05be09ca251"
+      ],
+      [
+        30184,
+        "0x432036208d2717394d2614d6697c46df3ed69540"
+      ],
+      [
+        30243,
+        "0x9592f08387134e218327e6e8423400eb845ede0e"
+      ],
+      [
+        30102,
+        "0xa4080f1778e69467e905b8d6f72f6e441f9e9484"
+      ],
+      [
+        30159,
+        "0x555982d2e211745b96736665e19d9308b615f78e"
+      ],
+      [
+        30359,
+        "0xfd0f80899983b8d46152aa1717d76cba71a31616"
+      ],
+      [
+        30112,
+        "0xe55e19fb4f2d85af758950957714292dac1e25b2"
+      ],
+      [
+        30116,
+        "0xe55e19fb4f2d85af758950957714292dac1e25b2"
+      ],
+      [
+        30151,
+        "0x67c10c397dd0ba417329543c1a40eb48aaa7cd00"
+      ],
+      [
+        30126,
+        "0xf44938b0125a6662f9536281ad2cd6c499f22004"
+      ],
+      [
+        30167,
+        "0xd80d8688b02b3fd3afb81cdb124f188bb5ad0445"
+      ],
+      [
+        30111,
+        "0x5a5fff6f753d7c11a56a52fe47a177a87e431655"
+      ],
+      [
+        30109,
+        "0xf8f9efc0db77d8881500bb06ff5d6abc3070e695"
+      ]
+    ]
+  },
+  "0xf0655dcee37e5c0b70fffd70d85f88f8edf0aff6": {
+    "symbol": "UNIDX",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0x5429706887fcb58a595677b73e9b0441c25d993d"
+      ],
+      [
+        30184,
+        "0x6b4712ae9797c199edd44f897ca09bc57628a1cf"
+      ],
+      [
+        30112,
+        "0x0483a76d80d0afec6bd2afd12c1ad865b9df1471"
+      ],
+      [
+        30111,
+        "0x28b42698caf46b4b012cf38b6c75867e0762186d"
+      ]
+    ]
+  },
+  "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
+    "symbol": "USDC",
+    "decimals": 6,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30150,
+        "0x6270b58be569a7c0b8f47594f191631ae5b2c86c"
+      ]
+    ]
+  },
+  "0xdac17f958d2ee523a2206206994597c13d831ec7": {
+    "symbol": "USDT",
+    "decimals": 6,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30150,
+        "0xd6dab4cff47df175349e6e7ee2bf7c40bb8c05a3"
+      ]
+    ]
+  },
+  "0x0261018aa50e28133c1ae7a29ebdf9bd21b878cb": {
+    "symbol": "UST",
+    "decimals": 6,
+    "type": "MintBurn",
+    "remotes": [
+      [
+        30110,
+        "0x13780e6d5696dd91454f6d3bbc2616687fea43d0"
+      ],
+      [
+        30211,
+        "0xb1da21b0531257a7e5aefa0cd3cbf23afc674ce1"
+      ],
+      [
+        30106,
+        "0xe97097de8d6a17be3c39d53ae63347706dcf8f43"
+      ],
+      [
+        30102,
+        "0xb7a6c5f0cc98d24cf4b2011842e64316ff6d042c"
+      ],
+      [
+        30115,
+        "0x360d6dd540e3448371876662fbe7f1acaf08c5ab"
+      ],
+      [
+        30112,
+        "0xa0554607e477cdc9d0ee2a6b087f4b2dc2815c22"
+      ],
+      [
+        30116,
+        "0xa0554607e477cdc9d0ee2a6b087f4b2dc2815c22"
+      ],
+      [
+        30151,
+        "0x0b5740c6b4a97f90ef2f0220651cca420b868ffb"
+      ],
+      [
+        30126,
+        "0x5cf84397944b9554a278870b510e86667681ff8d"
+      ],
+      [
+        30167,
+        "0xa9d0c0e124f53f4be1439ebc35a9c73c0e8275fb"
+      ],
+      [
+        30111,
+        "0xfb21b70922b9f6e3c6274bcd6cb1aa8a0fe20b80"
+      ],
+      [
+        30109,
+        "0x565098cba693b3325f9fe01d41b7a1cd792abab1"
+      ]
+    ]
+  },
+  "0xa8d7f5e7c78ed0fa097cc5ec66c1dc3104c9bbeb": {
+    "symbol": "VSTA",
+    "decimals": 18,
+    "type": "MintBurn",
+    "remotes": [
+      [
+        30110,
+        "0xa684cd057951541187f288294a1e1c2646aa2d24"
+      ]
+    ]
+  },
+  "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": {
+    "symbol": "WBTC",
+    "decimals": 8,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30150,
+        "0xdcbacf3f7a069922e677912998c8d57423c37dfa"
+      ]
+    ]
+  },
+  "0x1a7e4e63778b4f12a199c062f3efdd288afcbce8": {
+    "symbol": "EURA",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0x16bfc5fe024980124bef51d1d792dc539d1b5bf0"
+      ],
+      [
+        30111,
+        "0xa0554607e477cdc9d0ee2a6b087f4b2dc2815c22"
+      ]
+    ]
+  },
+  "0x02b5453d92b730f29a86a0d5ef6e930c4cf8860b": {
+    "symbol": "USDB",
+    "decimals": 18,
+    "type": "MintBurn",
+    "remotes": [
+      [
+        30106,
+        "0x5ab7084cb9d270c2cb052dd30dbecbca42f8620c"
+      ],
+      [
+        30102,
+        "0xc8699abbba90c7479dedccef19ef78969a2fc608"
+      ],
+      [
+        30112,
+        "0x6fc9383486c163fa48becdec79d6058f984f62ca"
+      ],
+      [
+        30167,
+        "0x3e193c39626bafb41ebe8bdd11ec7cca9b3ec0b2"
+      ],
+      [
+        30109,
+        "0xfa1fbb8ef55a4855e5688c0ee13ac3f202486286"
+      ]
+    ]
+  },
+  "0x0ab87046fbb341d058f17cbc4c1133f25a20a52f": {
+    "symbol": "gOHM",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0x8d9ba570d6cb60c7e3e0f31343efe75ab8e65fb1"
+      ],
+      [
+        30106,
+        "0x321e7092a180bb43555132ec53aaa65a5bf84251"
+      ],
+      [
+        30102,
+        "0x88918495892baf4536611e38e75d771dc6ec0863"
+      ],
+      [
+        30359,
+        "0xbb0a63a6ca2071c6c4bcac11a1a317b20e3e999c"
+      ],
+      [
+        30112,
+        "0x91fa20244fb509e8289ca630e5db3e9166233fdc"
+      ],
+      [
+        30116,
+        "0x67c10c397dd0ba417329543c1a40eb48aaa7cd00"
+      ],
+      [
+        30151,
+        "0xfb21b70922b9f6e3c6274bcd6cb1aa8a0fe20b80"
+      ],
+      [
+        30126,
+        "0xd2666441443daa61492ffe0f37717578714a4521"
+      ],
+      [
+        30167,
+        "0x3bf21ce864e58731b6f28d68d5928bcbeb0ad172"
+      ],
+      [
+        30111,
+        "0x0b5740c6b4a97f90ef2f0220651cca420b868ffb"
+      ],
+      [
+        30109,
+        "0xd8ca34fd379d9ca3c6ee3b3905678320f5b45195"
+      ]
+    ]
+  },
+  "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": {
+    "symbol": "WETH",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0x3ea9b0ab55f34fb188824ee288ceaefc63cf908e"
+      ],
+      [
+        30106,
+        "0x19e1ae0ee35c0404f835521146206595d37981ae"
+      ],
+      [
+        30184,
+        "0xb554a55358ff0382fb21f0a478c3546d1106be8c"
+      ],
+      [
+        30243,
+        "0xce971282faac9fabcf121944956da7142cccc855"
+      ],
+      [
+        30159,
+        "0x09fec30669d63a13c666d2129230dd5588e2e240"
+      ],
+      [
+        30115,
+        "0xfbdf0e31808d0aa7b9509aa6abc9754e48c58852"
+      ],
+      [
+        30112,
+        "0x67c10c397dd0ba417329543c1a40eb48aaa7cd00"
+      ],
+      [
+        30116,
+        "0x0b5740c6b4a97f90ef2f0220651cca420b868ffb"
+      ],
+      [
+        30150,
+        "0xcd6f29dc9ca217d0973d3d21bf58edd3ca871a86"
+      ],
+      [
+        30151,
+        "0x931b8f17764362a3325d30681009f0edd6211231"
+      ],
+      [
+        30126,
+        "0x3192ae73315c3634ffa217f71cf6cbc30fee349a"
+      ],
+      [
+        30111,
+        "0x809dc529f07651bd43a172e8db6f4a7a0d771036"
+      ]
+    ]
+  },
+  "0x1b84765de8b7566e4ceaf4d0fd3c5af52d3dde4f": {
+    "symbol": "nUSD",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0x2913e812cf0dcca30fb28e6cac3d2dcff4497688"
+      ],
+      [
+        30211,
+        "0x07379565cd8b0cae7c60dc78e7f601b34af2a21c"
+      ],
+      [
+        30106,
+        "0xcfc37a6ab183dd4aed08c204d1c2773c0b1bdf46"
+      ],
+      [
+        30243,
+        "0x3194b0a295d87fdaa54df852c248f7a6baf6c6e0"
+      ],
+      [
+        30102,
+        "0x23b891e5c62e0955ae2bd185990103928ab817b3"
+      ],
+      [
+        30159,
+        "0xd8836af2e565d3befce7d906af63ee45a57e8f80"
+      ],
+      [
+        30359,
+        "0x396c9c192dd323995346632581bef92a31ac623b"
+      ],
+      [
+        30115,
+        "0x3ad9dfe640e1a9cc1d9b0948620820d975c3803a"
+      ],
+      [
+        30112,
+        "0xed2a7edd7413021d440b09d654f3b87712abab66"
+      ],
+      [
+        30116,
+        "0xed2a7edd7413021d440b09d654f3b87712abab66"
+      ],
+      [
+        30151,
+        "0x961318fc85475e125b99cc9215f62679ae5200ab"
+      ],
+      [
+        30111,
+        "0x67c10c397dd0ba417329543c1a40eb48aaa7cd00"
+      ],
+      [
+        30109,
+        "0xb6c473756050de474286bed418b77aeac39b02af"
+      ]
+    ]
+  },
+  "0x853d955acef822db058eb8505911ed77f175b99e": {
+    "symbol": "FRAX",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30112,
+        "0x1852f70512298d56e9c8fdd905e02581e04ddb2a"
+      ],
+      [
+        30116,
+        "0x1852f70512298d56e9c8fdd905e02581e04ddb2a"
+      ],
+      [
+        30126,
+        "0xdd47a348ab60c61ad6b60ca8c31ea5e00ebfab4f"
+      ],
+      [
+        30167,
+        "0xe96ac70907fff3efee79f502c985a7a21bce407d"
+      ]
+    ]
+  },
+  "0xca76543cf381ebbb277be79574059e32108e3e65": {
+    "symbol": "wsOHM",
+    "decimals": 18,
+    "type": "WithdrawDeposit",
+    "remotes": [
+      [
+        30110,
+        "0x30bd4e574a15994b35ef9c7a5bc29002f1224821"
+      ],
+      [
+        30106,
+        "0x240e332cd26aae10622b24160d23425a17256f5d"
+      ]
+    ]
+  }
+}
